@@ -88,3 +88,12 @@ class Calculator<string> {
 int main() {
     Calculator<int> intCalc(10, 5);
     intCalc.displayResults();
+
+    Calculator<float> floatCalc(3.14, 2.71);
+    floatCalc.displayResults();
+
+    Calculator<string> stringCalc("Hello ", "World");
+    stringCalc.displayResults();
+
+    return 0;
+}
